@@ -61,3 +61,4 @@ On first startup, FIXTRACE automatically initializes `./data/fixtrace.db` with 1
 
 You can also register any new Citizen account via `/signup` and complete the full 6-digit Email OTP verification flow.
 # amazon_projectjiya
+# amazon_project
