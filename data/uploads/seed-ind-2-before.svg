@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E1B2E"/>
+      <stop offset="100%" stop-color="#0E1424"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#bg)"/>
+  <rect width="800" height="480" fill="url(#glow)"/>
+  <path d="M0 120H800M0 240H800M0 360H800M160 0V480M320 0V480M480 0V480M640 0V480" stroke="#F59E0B" stroke-opacity="0.09" stroke-width="1"/>
+  <!-- Stylized street surface & sensor reticle -->
+  <path d="M60 390L240 215H560L740 390" stroke="#94A3B8" stroke-opacity="0.28" stroke-width="2" fill="#0B1020" fill-opacity="0.45"/>
+  <path d="M400 220V390" stroke="#F59E0B" stroke-opacity="0.35" stroke-width="3" stroke-dasharray="14 14"/>
+  <ellipse cx="400" cy="300" rx="112" ry="44" fill="#090D18" stroke="#F59E0B" stroke-width="3" stroke-dasharray="8 6"/>
+         <ellipse cx="400" cy="300" rx="74" ry="25" fill="#F59E0B" fill-opacity="0.22"/>
+         <path d="M350 286L385 312M440 284L412 316M398 272V326" stroke="#F59E0B" stroke-width="2.2" stroke-opacity="0.75"/>
+  <!-- Telemetry HUD -->
+  <rect x="28" y="24" width="228" height="32" rx="8" fill="#0B1020" fill-opacity="0.82" stroke="#F59E0B" stroke-opacity="0.5"/>
+  <circle cx="46" cy="40" r="5" fill="#F59E0B"/>
+  <text x="60" y="44" fill="#F8FAFC" font-family="Inter, sans-serif" font-size="12" font-weight="700" letter-spacing="0.1em">INITIAL EVIDENCE</text>
+  <rect x="28" y="404" width="744" height="52" rx="10" fill="#0B1020" fill-opacity="0.86" stroke="#94A3B8" stroke-opacity="0.2"/>
+  <text x="46" y="427" fill="#F8FAFC" font-family="Inter, sans-serif" font-size="15" font-weight="700">FX-2026-00002 · Indiranagar</text>
+  <text x="46" y="446" fill="#94A3B8" font-family="monospace" font-size="12">CAPTURED 2026-10-14 · 12.9786N, 77.6409E</text>
+</svg>

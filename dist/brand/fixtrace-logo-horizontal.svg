@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 88" fill="none">
+  <defs>
+    <linearGradient id="hz-pin" x1="12" y1="8" x2="72" y2="78" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+  </defs>
+  <!-- Emblem -->
+  <g transform="translate(6, 4)">
+    <path d="M6 68C16 61 25 61 38 71C49 79 60 75 70 64" stroke="#38BDF8" stroke-opacity="0.48" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="4 4.5"/>
+    <circle cx="7" cy="67" r="2.3" fill="#38BDF8" fill-opacity="0.65"/>
+    <path d="M38 7L62 20.5V44L38 70L14 44V20.5L38 7Z" fill="#0B1020" stroke="url(#hz-pin)" stroke-width="3.2" stroke-linejoin="round"/>
+    <path d="M27.5 23.5H50.5V29.8H34.5V36.5H46.8V42.4H34.5V54H27.5V23.5Z" fill="#F8FAFC"/>
+    <circle cx="54.2" cy="39.5" r="7" fill="#F59E0B" fill-opacity="0.2"/>
+    <circle cx="54.2" cy="39.5" r="3.9" fill="#F59E0B"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="92" y="45" fill="#F8FAFC" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="31" font-weight="800" letter-spacing="0.14em">FIX<tspan fill="#38BDF8">TRACE</tspan></text>
+  <text x="93" y="65" fill="#94A3B8" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="600" letter-spacing="0.22em">THE CITY THAT NEVER FORGETS</text>
+</svg>

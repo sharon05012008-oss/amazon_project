@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="ft-pin-grad" x1="12" y1="6" x2="52" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="ft-bg-grad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0B1020"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#ft-bg-grad)"/>
+  <rect x="1" y="1" width="62" height="62" rx="15" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1.5"/>
+  <!-- Subtle telemetry tracking path -->
+  <path d="M12 50C18 46 24 46 32 52C40 57 47 54 53 47" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round" stroke-dasharray="3.5 3.5"/>
+  <!-- Geometric chamfered location pin -->
+  <path d="M32 9L48 18V33.5L32 51L16 33.5V18L32 9Z" fill="#0B1020" stroke="url(#ft-pin-grad)" stroke-width="2.75" stroke-linejoin="round"/>
+  <!-- Integrated architectural letter F -->
+  <path d="M24.5 20.5H40.5V25H29.5V29.5H38V33.8H29.5V41.5H24.5V20.5Z" fill="#F8FAFC"/>
+  <!-- Active amber tracking point -->
+  <circle cx="43.5" cy="31.6" r="3.4" fill="#F59E0B"/>
+  <circle cx="43.5" cy="31.6" r="6" fill="#F59E0B" fill-opacity="0.22"/>
+</svg>

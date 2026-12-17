@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 88" fill="none">
+  <rect width="360" height="88" rx="14" fill="#F8FAFC"/>
+  <g transform="translate(14, 4)">
+    <path d="M6 68C16 61 25 61 38 71C49 79 60 75 70 64" stroke="#0284C7" stroke-opacity="0.45" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="4 4.5"/>
+    <path d="M38 7L62 20.5V44L38 70L14 44V20.5L38 7Z" fill="#0B1020" stroke="#0284C7" stroke-width="3.2" stroke-linejoin="round"/>
+    <path d="M27.5 23.5H50.5V29.8H34.5V36.5H46.8V42.4H34.5V54H27.5V23.5Z" fill="#F8FAFC"/>
+    <circle cx="54.2" cy="39.5" r="7" fill="#D97706" fill-opacity="0.22"/>
+    <circle cx="54.2" cy="39.5" r="3.9" fill="#D97706"/>
+  </g>
+  <text x="98" y="45" fill="#0B1020" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="30" font-weight="800" letter-spacing="0.14em">FIX<tspan fill="#0284C7">TRACE</tspan></text>
+  <text x="99" y="65" fill="#475569" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" letter-spacing="0.21em">THE CITY THAT NEVER FORGETS</text>
+</svg>

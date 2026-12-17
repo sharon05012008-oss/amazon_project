@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="sq-bg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#172033"/>
+      <stop offset="55%" stop-color="#0E1528"/>
+      <stop offset="100%" stop-color="#0B1020"/>
+    </linearGradient>
+    <linearGradient id="sq-pin" x1="28" y1="16" x2="100" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#sq-bg)"/>
+  <rect x="1.5" y="1.5" width="125" height="125" rx="26.5" stroke="#38BDF8" stroke-opacity="0.2" stroke-width="2"/>
+  <!-- Subtle spatial coordinate grid -->
+  <path d="M24 64H104M64 24V104" stroke="#94A3B8" stroke-opacity="0.08" stroke-width="1"/>
+  <circle cx="64" cy="64" r="44" stroke="#38BDF8" stroke-opacity="0.09" stroke-width="1" stroke-dasharray="4 6"/>
+  <!-- Tracking path wrapping beneath pin tip -->
+  <path d="M20 98C33 88 46 89 64 103C80 115 95 108 108 93" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="3" stroke-linecap="round" stroke-dasharray="5 6"/>
+  <circle cx="22" cy="96.5" r="3" fill="#38BDF8" fill-opacity="0.6"/>
+  <!-- Geometric precision pin -->
+  <path d="M64 17L96 35V66.5L64 101L32 66.5V35L64 17Z" fill="#0B1020" fill-opacity="0.9" stroke="url(#sq-pin)" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Inner telemetry facet -->
+  <path d="M64 25L89 39V63.5L64 90.5L39 63.5V39L64 25Z" stroke="#38BDF8" stroke-opacity="0.16" stroke-width="1.25"/>
+  <!-- Architectural letter F integrated into pin -->
+  <path d="M49 39.5H81V48H58.5V57H75.5V65H58.5V80.5H49V39.5Z" fill="#F8FAFC"/>
+  <!-- Amber live tracking beacon -->
+  <circle cx="85" cy="61" r="10" fill="#F59E0B" fill-opacity="0.18"/>
+  <circle cx="85" cy="61" r="5.5" fill="#F59E0B"/>
+  <circle cx="85" cy="61" r="2" fill="#FEF3C7"/>
+</svg>
